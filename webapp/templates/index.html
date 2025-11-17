@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Gen AI Projects — Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="brand">
+          <div class="logo">GA</div>
+          <div>
+            <div class="title">Gen AI Projects</div>
+            <div class="subtitle">A simple home page for experimental GenAI projects</div>
+          </div>
+        </div>
+        <nav>
+          <a class="button" href="#projects">Explore</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <h1>Welcome</h1>
+        <p>This is a lightweight landing page for Gen AI experiments — examples, demos and links to running services.</p>
+
+        <div id="projects" class="grid">
+          <article class="card">
+            <img src="{{ url_for('static', filename='img/demo1.svg') }}" alt="Text demo placeholder">
+            <h3>Text + Prompting Demo</h3>
+            <p>Small interactive demo for prompt engineering and response comparison (placeholder).</p>
+          </article>
+
+          <article class="card">
+            <img src="{{ url_for('static', filename='img/demo2.svg') }}" alt="Image demo placeholder">
+            <h3>Image Generation</h3>
+            <p>Experiment area for image synthesis pipelines and galleries.</p>
+          </article>
+
+          <article class="card">
+            <img src="{{ url_for('static', filename='img/demo3.svg') }}" alt="Benchmarks placeholder">
+            <h3>Model Benchmarks</h3>
+            <p>Tiny benchmarks and latency measurements for models you host or call.</p>
+          </article>
+        </div>
+      </section>
+
+      <div class="footer">Built for the `GenAITesting` repo — add links to live demos or notes here.</div>
+    </div>
+  </body>
+</html>
